@@ -172,5 +172,6 @@ public class Main implements ApplicationListener {
 
     @Override
     public void dispose() {
+        shapeRenderer.dispose();
     }
 }
