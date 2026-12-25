@@ -123,8 +123,8 @@ public class Main implements ApplicationListener {
 
         drawTable();
 
-        drawPaddle(PADDLE_PADDING, player1Y);
-        drawPaddle(WORLD_WIDTH - PADDLE_PADDING - PADDLE_WIDTH, player2Y);
+        drawPaddle(PADDLE_PADDING, player1Y, Color.YELLOW);
+        drawPaddle(WORLD_WIDTH - PADDLE_PADDING - PADDLE_WIDTH, player2Y, Color.RED);
 
         drawBall(ballX, ballY);
 
@@ -147,7 +147,8 @@ public class Main implements ApplicationListener {
         }
     }
 
-    public void drawPaddle(float x, float y) {
+    public void drawPaddle(float x, float y, Color color) {
+        shapeRenderer.setColor(color);
         shapeRenderer.rect(x, y, PADDLE_WIDTH, PADDLE_HEIGHT);
     }
 
