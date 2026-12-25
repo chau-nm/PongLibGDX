@@ -12,8 +12,6 @@ import com.badlogic.gdx.utils.ScreenUtils;
 import com.badlogic.gdx.utils.viewport.FitViewport;
 import com.badlogic.gdx.math.Rectangle;
 
-import java.awt.*;
-
 /** {@link com.badlogic.gdx.ApplicationListener} implementation shared by all platforms. */
 public class Main implements ApplicationListener {
     private static final float WORLD_WIDTH = 16f;
@@ -116,10 +114,6 @@ public class Main implements ApplicationListener {
         }
     }
 
-    public void gameOver() {
-
-    }
-
     public void draw() {
         ScreenUtils.clear(Color.BLACK);
 
@@ -145,11 +139,11 @@ public class Main implements ApplicationListener {
         shapeRenderer.rect(0.1f, 0.1f, WORLD_WIDTH - 0.2f, WORLD_HEIGHT - 0.2f);
 
         shapeRenderer.setColor(Color.GRAY);
-        shapeRenderer.rectLine(0f, (WORLD_HEIGHT + 0.05f) / 2f, WORLD_WIDTH, (WORLD_HEIGHT + 0.05f) / 2f, 0.05f);
+        shapeRenderer.rectLine(0f, WORLD_HEIGHT / 2f, WORLD_WIDTH, WORLD_HEIGHT / 2f, 0.05f);
 
         shapeRenderer.setColor(Color.WHITE);
         for (float y = 0.1f; y < WORLD_HEIGHT; y += 0.5f) {
-            shapeRenderer.rectLine((WORLD_WIDTH + 0.05f)/ 2, y, (WORLD_WIDTH + 0.05f)/ 2, y + 0.3f, 0.05f);
+            shapeRenderer.rectLine(WORLD_WIDTH / 2, y, WORLD_WIDTH / 2, y + 0.3f, 0.05f);
         }
     }
 
