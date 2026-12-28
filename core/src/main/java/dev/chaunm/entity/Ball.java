@@ -1,8 +1,9 @@
-package dev.chaunm;
+package dev.chaunm.entity;
 
 import com.badlogic.gdx.graphics.Color;
 import com.badlogic.gdx.graphics.glutils.ShapeRenderer;
 import com.badlogic.gdx.math.Circle;
+import dev.chaunm.World;
 
 public class Ball implements Entity {
     private static final float RADIUS = 0.25f;

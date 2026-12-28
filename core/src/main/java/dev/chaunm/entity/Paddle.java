@@ -1,4 +1,4 @@
-package dev.chaunm;
+package dev.chaunm.entity;
 
 
 import com.badlogic.gdx.Gdx;
@@ -6,6 +6,7 @@ import com.badlogic.gdx.graphics.Color;
 import com.badlogic.gdx.graphics.glutils.ShapeRenderer;
 import com.badlogic.gdx.math.MathUtils;
 import com.badlogic.gdx.math.Rectangle;
+import dev.chaunm.World;
 
 public class Paddle implements Entity {
     public static final float WIDTH = 0.3f;

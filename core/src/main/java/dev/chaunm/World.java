@@ -4,6 +4,9 @@ import com.badlogic.gdx.Input;
 import com.badlogic.gdx.graphics.Color;
 import com.badlogic.gdx.graphics.glutils.ShapeRenderer;
 import com.badlogic.gdx.math.Intersector;
+import dev.chaunm.entity.Ball;
+import dev.chaunm.entity.Entity;
+import dev.chaunm.entity.Paddle;
 
 import java.util.List;
 

@@ -1,4 +1,4 @@
-package dev.chaunm;
+package dev.chaunm.entity;
 
 import com.badlogic.gdx.graphics.glutils.ShapeRenderer;
 
