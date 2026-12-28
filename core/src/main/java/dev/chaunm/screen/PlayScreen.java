@@ -39,7 +39,7 @@ public class PlayScreen implements Screen {
     public void update(float delta) {
         world.update(delta);
         if (world.winner() != null) {
-            game.setScreen(new WinScreen(game, world.winner()));
+            game.setScreen(new WinScreen(game, this, world.winner()));
         }
     }
 
