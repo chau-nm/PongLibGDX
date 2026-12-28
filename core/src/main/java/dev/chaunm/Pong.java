@@ -6,6 +6,7 @@ import com.badlogic.gdx.graphics.g2d.SpriteBatch;
 import com.badlogic.gdx.graphics.glutils.ShapeRenderer;
 import com.badlogic.gdx.utils.viewport.FitViewport;
 import com.badlogic.gdx.utils.viewport.Viewport;
+import dev.chaunm.entity.World;
 import dev.chaunm.screen.StartScreen;
 
 public class Pong extends Game {
@@ -23,6 +24,14 @@ public class Pong extends Game {
         batch = new SpriteBatch();
 
         this.setScreen(new StartScreen(this));
+    }
+
+    @Override
+    public void dispose() {
+        super.dispose();
+        renderer.dispose();
+        batch.dispose();
+        font.dispose();
     }
 
     public Viewport viewport() {

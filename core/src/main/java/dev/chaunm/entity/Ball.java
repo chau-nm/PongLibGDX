@@ -3,7 +3,6 @@ package dev.chaunm.entity;
 import com.badlogic.gdx.graphics.Color;
 import com.badlogic.gdx.graphics.glutils.ShapeRenderer;
 import com.badlogic.gdx.math.Circle;
-import dev.chaunm.World;
 
 public class Ball implements Entity {
     private static final float RADIUS = 0.25f;
@@ -31,6 +30,14 @@ public class Ball implements Entity {
 
     public boolean movingLeft() {
         return velocityX < 0;
+    }
+
+    public boolean outLeft()  {
+        return bounds.x + RADIUS < 0;
+    }
+
+    public boolean outRight() {
+        return bounds.x - RADIUS > World.WIDTH;
     }
 
     @Override

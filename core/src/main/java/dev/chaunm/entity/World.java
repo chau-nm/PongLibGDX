@@ -1,12 +1,9 @@
-package dev.chaunm;
+package dev.chaunm.entity;
 
 import com.badlogic.gdx.Input;
 import com.badlogic.gdx.graphics.Color;
 import com.badlogic.gdx.graphics.glutils.ShapeRenderer;
 import com.badlogic.gdx.math.Intersector;
-import dev.chaunm.entity.Ball;
-import dev.chaunm.entity.Entity;
-import dev.chaunm.entity.Paddle;
 
 import java.util.List;
 
@@ -23,9 +20,22 @@ public class World {
 
     private final List<Entity> entities = List.of(left, right, ball);
 
+    private String winner;
+
     public void update(float delta) {
         for (Entity e : entities) e.update(delta);
-        collideBallWithPaddles();       // sau khi mọi thứ đã đi xong
+        collideBallWithPaddles();
+        checkWin();
+    }
+
+    private void checkWin() {
+        if (ball.outLeft()) {
+            winner = "RIGHT WIN";
+        }
+
+        if (ball.outRight()) {
+            winner =  "LEFT WIN";
+        }
     }
 
     private void collideBallWithPaddles() {
@@ -52,5 +62,9 @@ public class World {
         for (float y = 0.1f; y < HEIGHT; y += 0.5f) {
             renderer.rectLine(WIDTH / 2, y, WIDTH / 2, y + 0.3f, 0.05f);
         }
+    }
+
+    public String winner() {
+        return winner;
     }
 }

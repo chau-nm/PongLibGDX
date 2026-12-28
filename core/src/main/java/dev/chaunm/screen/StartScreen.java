@@ -12,7 +12,7 @@ import com.badlogic.gdx.math.MathUtils;
 import com.badlogic.gdx.utils.ScreenUtils;
 import com.badlogic.gdx.utils.viewport.Viewport;
 import dev.chaunm.Pong;
-import dev.chaunm.World;
+import dev.chaunm.entity.World;
 
 public class StartScreen implements Screen {
     private final Pong game;
